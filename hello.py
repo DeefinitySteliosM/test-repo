@@ -19,11 +19,9 @@ class Cat(Animal):
         return f"{self.name} says meow"
 
 # Or with named arguments (clearer)
-poodle = Dog("paok",breed="Poodle")
+poodle = Dog("Azure",breed="Poodle")
 
 cat1 = Cat("Tesla")
 
 print(poodle.describe())  # Buddy is a Golden Retriever
 print(poodle.is_pet)      # True (inherited from Animal)
-print(poodle.eat())
-print(cat1.meow())
